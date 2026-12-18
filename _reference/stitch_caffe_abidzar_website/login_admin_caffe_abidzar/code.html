@@ -1,0 +1,235 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin — Caffe Abidzar</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'putih': '#FFFFFF',
+        'cream': '#F5F0E8',
+        'beige': '#E8DCCB',
+        'cokelat-kopi': '#795548',
+        'cokelat-gelap': '#3E3028',
+        'light-primary': '#5F3E32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#795548',
+        'light-on-primary-container': '#FDCDBC',
+        'light-secondary': '#6D5A54',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F4DAD2',
+        'light-on-secondary-container': '#725E58',
+        'light-tertiary': '#2C4B4A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#446362',
+        'light-on-tertiary-container': '#BCDEDC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F0E8',
+        'light-on-background': '#3E3028',
+        'light-surface': '#FEF9F1',
+        'light-surface-dim': '#DED9D2',
+        'light-surface-bright': '#FEF9F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F3EB',
+        'light-surface-container': '#F2EDE5',
+        'light-surface-container-high': '#E8DCCB',
+        'light-surface-container-highest': '#E7E2DA',
+        'light-on-surface': '#3E3028',
+        'light-surface-variant': '#F1DFD9',
+        'light-on-surface-variant': '#504440',
+        'light-outline': '#82746F',
+        'light-outline-variant': '#D4C3BD',
+        'light-inverse-surface': '#32302B',
+        'light-inverse-on-surface': '#F5F0E8',
+        'light-inverse-primary': '#EBBCAC',
+        'dark-primary': '#EBBCAC',
+        'dark-on-primary': '#46291E',
+        'dark-primary-container': '#795548',
+        'dark-on-primary-container': '#FDCDBC',
+        'dark-secondary': '#DAC1B9',
+        'dark-on-secondary': '#3C2D27',
+        'dark-secondary-container': '#57453F',
+        'dark-on-secondary-container': '#CBB3AB',
+        'dark-tertiary': '#ACCDCB',
+        'dark-on-tertiary': '#163535',
+        'dark-tertiary-container': '#446362',
+        'dark-on-tertiary-container': '#BCDEDC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14130F',
+        'dark-on-background': '#E7E2DA',
+        'dark-surface': '#14130F',
+        'dark-surface-dim': '#14130F',
+        'dark-surface-bright': '#3B3934',
+        'dark-surface-container-lowest': '#0F0E0A',
+        'dark-surface-container-low': '#1D1C17',
+        'dark-surface-container': '#21201B',
+        'dark-surface-container-high': '#2B2A25',
+        'dark-surface-container-highest': '#36352F',
+        'dark-on-surface': '#E7E2DA',
+        'dark-surface-variant': '#504440',
+        'dark-on-surface-variant': '#D4C3BD',
+        'dark-outline': '#9D8D88',
+        'dark-outline-variant': '#504440',
+        'dark-inverse-surface': '#E7E2DA',
+        'dark-inverse-on-surface': '#32302B',
+        'dark-inverse-primary': '#7A5649',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&amp;family=Lato:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <main class="min-h-[1024px] flex flex-col items-center justify-center p-gutter-md md:p-gutter-xl" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <div class="w-full max-w-md flex flex-col gap-gutter-lg">
+      <!-- Identitas Brand -->
+      <div class="flex flex-col items-center text-center gap-gutter-sm">
+        <span class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+          <i data-lucide="coffee" class="w-6 h-6" aria-hidden="true"></i>
+        </span>
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-cokelat-gelap">Portal Pengelola</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Masuk untuk mengelola daftar menu, harga, dan pesanan Caffe Abidzar.</p>
+        </div>
+      </div>
+
+      <!-- Kartu Login -->
+      <section class="bg-putih rounded-xl p-gutter-xl border border-light-outline-variant/40 shadow-sm flex flex-col gap-gutter-lg">
+        <form id="admin-login-form" class="flex flex-col gap-gutter-md">
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-cokelat-gelap">Email Administrator</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="absolute left-3 text-light-on-surface-variant pointer-events-none flex items-center">
+                <i data-lucide="mail" class="w-4 h-4"></i>
+              </span>
+              <input type="email" inputmode="email" required value="admin@caffeabidzar.id" placeholder="admin@caffeabidzar.id" class="w-full rounded pl-10 pr-gutter-md py-2.5 bg-putih border border-light-outline-variant text-cokelat-gelap font-body text-body-md placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-cokelat-gelap">Kata Sandi</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="absolute left-3 text-light-on-surface-variant pointer-events-none flex items-center">
+                <i data-lucide="lock" class="w-4 h-4"></i>
+              </span>
+              <input id="admin-password" type="password" autocomplete="current-password" required value="••••••••••" class="w-full rounded pl-10 pr-12 py-2.5 bg-putih border border-light-outline-variant text-cokelat-gelap font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <button type="button" id="toggle-password" aria-label="Tampilkan atau sembunyikan kata sandi" class="absolute right-3 text-light-on-surface-variant hover:text-cokelat-gelap flex items-center">
+                <i data-lucide="eye" class="w-4 h-4" aria-hidden="true"></i>
+              </button>
+            </div>
+          </label>
+
+          <div class="pt-gutter-xs">
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-cokelat-kopi">
+              <span data-design-text-token="label-lg">Masuk ke Dashboard</span>
+              <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <div class="text-center">
+        <a href="../beranda/Beranda.html" class="inline-flex items-center gap-gutter-xs text-light-on-surface-variant hover:text-cokelat-gelap transition-colors">
+          <i data-lucide="arrow-left" class="w-4 h-4" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Kembali ke Website Utama</span>
+        </a>
+      </div>
+    </div>
+
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+
+      const pwInput = document.getElementById('admin-password');
+      const toggleBtn = document.getElementById('toggle-password');
+      if (pwInput && toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+          pwInput.type = pwInput.type === 'password' ? 'text' : 'password';
+        });
+      }
+
+      const form = document.getElementById('admin-login-form');
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          window.location.href = '../dashboard-admin/DashboardAdmin.html';
+        });
+      }
+    });
+  </script>
+
+
+</body></html>

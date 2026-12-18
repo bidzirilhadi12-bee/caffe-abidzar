@@ -1,0 +1,298 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tentang Kami — Caffe Abidzar</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'putih': '#FFFFFF',
+        'cream': '#F5F0E8',
+        'beige': '#E8DCCB',
+        'cokelat-kopi': '#795548',
+        'cokelat-gelap': '#3E3028',
+        'light-primary': '#5F3E32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#795548',
+        'light-on-primary-container': '#FDCDBC',
+        'light-secondary': '#6D5A54',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F4DAD2',
+        'light-on-secondary-container': '#725E58',
+        'light-tertiary': '#2C4B4A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#446362',
+        'light-on-tertiary-container': '#BCDEDC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F0E8',
+        'light-on-background': '#3E3028',
+        'light-surface': '#FEF9F1',
+        'light-surface-dim': '#DED9D2',
+        'light-surface-bright': '#FEF9F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F3EB',
+        'light-surface-container': '#F2EDE5',
+        'light-surface-container-high': '#E8DCCB',
+        'light-surface-container-highest': '#E7E2DA',
+        'light-on-surface': '#3E3028',
+        'light-surface-variant': '#F1DFD9',
+        'light-on-surface-variant': '#504440',
+        'light-outline': '#82746F',
+        'light-outline-variant': '#D4C3BD',
+        'light-inverse-surface': '#32302B',
+        'light-inverse-on-surface': '#F5F0E8',
+        'light-inverse-primary': '#EBBCAC',
+        'dark-primary': '#EBBCAC',
+        'dark-on-primary': '#46291E',
+        'dark-primary-container': '#795548',
+        'dark-on-primary-container': '#FDCDBC',
+        'dark-secondary': '#DAC1B9',
+        'dark-on-secondary': '#3C2D27',
+        'dark-secondary-container': '#57453F',
+        'dark-on-secondary-container': '#CBB3AB',
+        'dark-tertiary': '#ACCDCB',
+        'dark-on-tertiary': '#163535',
+        'dark-tertiary-container': '#446362',
+        'dark-on-tertiary-container': '#BCDEDC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14130F',
+        'dark-on-background': '#E7E2DA',
+        'dark-surface': '#14130F',
+        'dark-surface-dim': '#14130F',
+        'dark-surface-bright': '#3B3934',
+        'dark-surface-container-lowest': '#0F0E0A',
+        'dark-surface-container-low': '#1D1C17',
+        'dark-surface-container': '#21201B',
+        'dark-surface-container-high': '#2B2A25',
+        'dark-surface-container-highest': '#36352F',
+        'dark-on-surface': '#E7E2DA',
+        'dark-surface-variant': '#504440',
+        'dark-on-surface-variant': '#D4C3BD',
+        'dark-outline': '#9D8D88',
+        'dark-outline-variant': '#504440',
+        'dark-inverse-surface': '#E7E2DA',
+        'dark-inverse-on-surface': '#32302B',
+        'dark-inverse-primary': '#7A5649',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&amp;family=Lato:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Header & Navigasi Utama (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-putih border-b border-light-outline-variant/50">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../beranda/Beranda.html" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded">
+          <span class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <i data-lucide="coffee" class="w-5 h-5" aria-hidden="true"></i>
+          </span>
+          <span class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-cokelat-gelap leading-tight">Caffe Abidzar</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Specialty Coffee &amp; Pastry</span>
+          </span>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../beranda/Beranda.html" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-cokelat-gelap transition-colors duration-state-change ease-state-change py-1">Beranda</a>
+          <a href="../menu/Menu.html" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-cokelat-gelap transition-colors duration-state-change ease-state-change py-1">Menu</a>
+          <a href="#tentang" data-design-text-token="label-lg" class="font-body text-label-lg text-light-primary border-b-2 border-light-primary py-1">Tentang Kami</a>
+          <a href="../kontak/Kontak.html" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-cokelat-gelap transition-colors duration-state-change ease-state-change py-1">Kontak</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../keranjang/KeranjangBelanja.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Buka keranjang belanja" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-cream text-cokelat-gelap border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-beige">
+            <i data-lucide="shopping-bag" class="w-5 h-5" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm tabular-nums flex items-center justify-center">3</span>
+          </a>
+
+          <button type="button" id="mobile-menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-cream text-cokelat-gelap border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-beige">
+            <i data-lucide="menu" class="w-5 h-5" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" hidden aria-label="Navigasi seluler" class="md:hidden bg-putih border-t border-light-outline-variant/50 px-gutter-md py-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="../beranda/Beranda.html" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant py-2">Beranda</a>
+          <a href="../menu/Menu.html" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant py-2">Menu</a>
+          <a href="#tentang" data-design-text-token="label-lg" class="font-body text-label-lg text-light-primary py-2">Tentang Kami</a>
+          <a href="../kontak/Kontak.html" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant py-2">Kontak</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="tentang" class="flex-1">
+
+      <!-- Sejarah & Deskripsi Usaha -->
+      <section class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-gutter-xl md:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-cokelat-kopi">Kisah &amp; Sejarah Kami</span>
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-cokelat-gelap text-balance">Berawal dari Kecintaan pada Kopi Nusantara</h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Berdiri sejak 2022 di Jakarta Selatan, Caffe Abidzar lahir dari keinginan sederhana: menghadirkan ruang tenang berdesain modern minimalis di mana mahasiswa, pekerja kantoran, dan penikmat kopi dapat menikmati seduhan berkualitas tanpa keramaian yang mengganggu.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+              Kami bermitra langsung dengan roaster lokal untuk menjaga kesegaran biji kopi Arabika dari Gayo, Toraja, dan Priangan, serta memanggang pastry setiap pagi sebagai teman minum kopi.
+            </p>
+          </div>
+
+          <!-- Galeri Foto Suasana Kafe -->
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="rounded-xl overflow-hidden bg-beige border border-light-outline-variant/40 shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCBPVPbc1zRV_Ix_Tozcr3EGCK0IOzHRvxB97ntfx25Sw9N-dZhk81r07sq6bBTuqYHC9W7ovtiTaJKgslhFpk7WG5VAUrt1Nh-P9ekld82_htfxDxt5XZQCmzlEsI3kCBTummdfY_78D3EcJiIzJmxSghdHocrLiQ59XAfX0LoonbuUMgnwKP3Qb-mwKNw_fb-gbk6GsMgei1CVxdLXftLHn98yepTQsXxrlrhZiaLiiWdVNFXsNhDRA" alt="Barista menyeduh kopi manual brew di bar Caffe Abidzar" class="w-full aspect-[4/3] object-cover">
+            </div>
+            <div class="rounded-xl overflow-hidden bg-beige border border-light-outline-variant/40 shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTv-coIDL7KQ5I7iiYcFAnka77BARvqhAPmwd8gBGOgooS-Lc42C805g0AOODwN2onJdVyUgWaOf_FTUCIH3JwHXmCsAHahmAg_U9r4UCXxXmWqAUTpU7Qczb0_tQ0nKoOQflX8exfCcQwRc7_GXdDHX6nIIuPED5pVjnyIHoD8mHICWBHXB_rmKbJDW0TyHtA4cLs9omCUlGkV7HlW1AHV0aNt47i70zKpfQ0Q4laLUI9GZrjTFhqWROF8XJl" alt="Sudut tempat duduk yang tenang dan terang di Caffe Abidzar" class="w-full aspect-[4/3] object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visi & Misi -->
+      <section class="bg-light-surface border-t border-light-outline-variant/40 py-gutter-xl md:py-section">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-putih rounded-lg p-gutter-xl border border-light-outline-variant/40 shadow-sm flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-cokelat-kopi">Visi</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-cokelat-gelap">Menjadi Ruang Ketiga yang Hangat &amp; Terpercaya</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Menghadirkan kedai kopi modern yang dikenal karena konsistensi rasa, pelayanan ramah, dan kenyamanan ruang untuk berkarya maupun bersantai.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-putih rounded-lg p-gutter-xl border border-light-outline-variant/40 shadow-sm flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-cokelat-kopi">Misi</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-cokelat-gelap">Kualitas Bahan, Kemudahan Akses Digital</h2>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant flex items-start gap-gutter-sm">
+                <i data-lucide="check" class="w-4 h-4 text-light-primary shrink-0 mt-1" aria-hidden="true"></i>
+                <span>Menggunakan biji kopi Nusantara pilihan dan bahan baku segar setiap hari.</span>
+              </li>
+              <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant flex items-start gap-gutter-sm">
+                <i data-lucide="check" class="w-4 h-4 text-light-primary shrink-0 mt-1" aria-hidden="true"></i>
+                <span>Menyediakan katalog menu transparan dan pemesanan praktis melalui WhatsApp.</span>
+              </li>
+              <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant flex items-start gap-gutter-sm">
+                <i data-lucide="check" class="w-4 h-4 text-light-primary shrink-0 mt-1" aria-hidden="true"></i>
+                <span>Menjaga suasana kafe tetap bersih, tenang, dan nyaman bagi setiap pengunjung.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="bg-cokelat-gelap text-cream py-gutter-xl">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-putih">Caffe Abidzar</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-beige">Jl. Kemang Raya No. 48, Jakarta Selatan • 08.00 – 22.00 WIB</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="../beranda/Beranda.html" data-design-text-token="label-lg" class="font-body text-label-lg text-cream hover:text-beige transition-colors duration-state-change ease-state-change">Beranda</a>
+          <a href="../menu/Menu.html" data-design-text-token="label-lg" class="font-body text-label-lg text-cream hover:text-beige transition-colors duration-state-change ease-state-change">Menu</a>
+          <a href="#tentang" data-design-text-token="label-lg" class="font-body text-label-lg text-cream hover:text-beige transition-colors duration-state-change ease-state-change">Tentang Kami</a>
+          <a href="../kontak/Kontak.html" data-design-text-token="label-lg" class="font-body text-label-lg text-cream hover:text-beige transition-colors duration-state-change ease-state-change">Kontak</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileToggle && mobileMenu) {
+        mobileToggle.addEventListener('click', () => {
+          const isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenu.removeAttribute('hidden');
+            mobileToggle.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            mobileToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    });
+  </script>
+
+
+</body></html>

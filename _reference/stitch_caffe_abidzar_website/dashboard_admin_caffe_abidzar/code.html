@@ -1,0 +1,564 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin — Caffe Abidzar</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'putih': '#FFFFFF',
+        'cream': '#F5F0E8',
+        'beige': '#E8DCCB',
+        'cokelat-kopi': '#795548',
+        'cokelat-gelap': '#3E3028',
+        'light-primary': '#5F3E32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#795548',
+        'light-on-primary-container': '#FDCDBC',
+        'light-secondary': '#6D5A54',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F4DAD2',
+        'light-on-secondary-container': '#725E58',
+        'light-tertiary': '#2C4B4A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#446362',
+        'light-on-tertiary-container': '#BCDEDC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F0E8',
+        'light-on-background': '#3E3028',
+        'light-surface': '#FEF9F1',
+        'light-surface-dim': '#DED9D2',
+        'light-surface-bright': '#FEF9F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F3EB',
+        'light-surface-container': '#F2EDE5',
+        'light-surface-container-high': '#E8DCCB',
+        'light-surface-container-highest': '#E7E2DA',
+        'light-on-surface': '#3E3028',
+        'light-surface-variant': '#F1DFD9',
+        'light-on-surface-variant': '#504440',
+        'light-outline': '#82746F',
+        'light-outline-variant': '#D4C3BD',
+        'light-inverse-surface': '#32302B',
+        'light-inverse-on-surface': '#F5F0E8',
+        'light-inverse-primary': '#EBBCAC',
+        'dark-primary': '#EBBCAC',
+        'dark-on-primary': '#46291E',
+        'dark-primary-container': '#795548',
+        'dark-on-primary-container': '#FDCDBC',
+        'dark-secondary': '#DAC1B9',
+        'dark-on-secondary': '#3C2D27',
+        'dark-secondary-container': '#57453F',
+        'dark-on-secondary-container': '#CBB3AB',
+        'dark-tertiary': '#ACCDCB',
+        'dark-on-tertiary': '#163535',
+        'dark-tertiary-container': '#446362',
+        'dark-on-tertiary-container': '#BCDEDC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14130F',
+        'dark-on-background': '#E7E2DA',
+        'dark-surface': '#14130F',
+        'dark-surface-dim': '#14130F',
+        'dark-surface-bright': '#3B3934',
+        'dark-surface-container-lowest': '#0F0E0A',
+        'dark-surface-container-low': '#1D1C17',
+        'dark-surface-container': '#21201B',
+        'dark-surface-container-high': '#2B2A25',
+        'dark-surface-container-highest': '#36352F',
+        'dark-on-surface': '#E7E2DA',
+        'dark-surface-variant': '#504440',
+        'dark-on-surface-variant': '#D4C3BD',
+        'dark-outline': '#9D8D88',
+        'dark-outline-variant': '#504440',
+        'dark-inverse-surface': '#E7E2DA',
+        'dark-inverse-on-surface': '#32302B',
+        'dark-inverse-primary': '#7A5649',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&amp;family=Lato:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sidebar Navigasi Admin -->
+    <aside class="lg:w-64 bg-cokelat-gelap text-cream flex flex-col justify-between p-gutter-lg shrink-0 lg:min-h-[1024px]" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 rounded-full bg-cokelat-kopi text-putih flex items-center justify-center shrink-0">
+              <i data-lucide="coffee" class="w-5 h-5" aria-hidden="true"></i>
+            </span>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-putih leading-tight">Caffe Abidzar</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm text-beige">Admin Panel</span>
+            </div>
+          </div>
+          <button type="button" id="admin-nav-toggle" aria-label="Menu admin" class="lg:hidden p-2 rounded bg-cokelat-kopi/40 text-putih">
+            <i data-lucide="menu" class="w-5 h-5" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <nav id="admin-nav" aria-label="Navigasi dashboard admin" class="hidden lg:flex flex-col gap-gutter-xs">
+          <button type="button" data-panel-tab="menu" class="admin-tab w-full flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-cokelat-kopi text-putih text-left transition-colors">
+            <i data-lucide="utensils" class="w-4 h-4" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Kelola Menu</span>
+          </button>
+          <button type="button" data-panel-tab="kategori" class="admin-tab w-full flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded text-beige hover:bg-cokelat-kopi/40 text-left transition-colors">
+            <i data-lucide="tags" class="w-4 h-4" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Kategori</span>
+          </button>
+          <button type="button" data-panel-tab="pesanan" class="admin-tab w-full flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded text-beige hover:bg-cokelat-kopi/40 text-left transition-colors">
+            <i data-lucide="clipboard-list" class="w-4 h-4" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Data Pesanan</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="hidden lg:flex flex-col gap-gutter-xs pt-gutter-lg border-t border-beige/20">
+        <a href="../beranda/Beranda.html" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded text-beige hover:text-putih transition-colors">
+          <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+          <span data-design-text-token="body-md" class="font-body text-body-md">Lihat Website</span>
+        </a>
+        <a href="../login-admin/LoginAdmin.html" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded text-beige hover:text-putih transition-colors">
+          <i data-lucide="log-out" class="w-4 h-4" aria-hidden="true"></i>
+          <span data-design-text-token="body-md" class="font-body text-body-md">Keluar</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Konten Utama Dashboard -->
+    <main class="flex-1 p-gutter-md md:p-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Header Halaman -->
+      <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-cokelat-kopi">Pengelola Kafe</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-cokelat-gelap">Dashboard Operasional</h1>
+        </div>
+        <button type="button" id="open-add-modal" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-cokelat-kopi transition-colors shrink-0">
+          <i data-lucide="plus" class="w-4 h-4" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Tambah Produk</span>
+        </button>
+      </header>
+
+      <!-- Ringkasan Metrik -->
+      <section aria-label="Ringkasan kafe" class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+        <article class="bg-putih rounded-lg p-gutter-lg border border-light-outline-variant/40 shadow-sm flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Total Produk Menu</span>
+          <span id="stat-products" data-design-text-token="headline-md" class="font-headline text-headline-md text-cokelat-gelap tabular-nums">8</span>
+        </article>
+        <article class="bg-putih rounded-lg p-gutter-lg border border-light-outline-variant/40 shadow-sm flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Kategori Aktif</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-cokelat-gelap tabular-nums">3</span>
+        </article>
+        <article class="bg-putih rounded-lg p-gutter-lg border border-light-outline-variant/40 shadow-sm flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Pesanan Hari Ini</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-cokelat-gelap tabular-nums">14</span>
+        </article>
+      </section>
+
+      <!-- Panel 1: Kelola Daftar Menu (CRUD) -->
+      <section id="panel-menu" class="bg-putih rounded-xl border border-light-outline-variant/40 shadow-sm overflow-hidden flex flex-col">
+        <div class="p-gutter-lg border-b border-light-outline-variant/40 flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-cokelat-gelap">Daftar Produk &amp; Harga</h2>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Kelola menu kopi, non-kopi, dan camilan</span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-cream/60 border-b border-light-outline-variant/40">
+                <th data-design-text-token="label-sm" class="py-3 px-gutter-lg font-body text-label-sm uppercase tracking-wider text-light-on-surface-variant">Produk</th>
+                <th data-design-text-token="label-sm" class="py-3 px-gutter-md font-body text-label-sm uppercase tracking-wider text-light-on-surface-variant">Kategori</th>
+                <th data-design-text-token="label-sm" class="py-3 px-gutter-md font-body text-label-sm uppercase tracking-wider text-light-on-surface-variant">Harga</th>
+                <th data-design-text-token="label-sm" class="py-3 px-gutter-lg font-body text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="admin-menu-body" class="divide-y divide-light-outline-variant/30">
+              <tr class="menu-row">
+                <td class="py-3.5 px-gutter-lg">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRiGDDK1K-F37velFnkBc3T17lbnHvTUuKWHHGiGllOdHKl-EKZHwvYEiWQhN-SEgRDnxZxHJCHddKWJTRR1bLe7iQKa_-eKrcdoaiaZ2e2GSoIohDUfaFiaiaFh5lVLsG97mWXJASKTjeASRpq9LZtpMfA_Q7vRlW7V-gGH-sJSFpRQvbgvLWY7UuBuHX2CfK2bwnJuQREyF620yGl0vmkl54rY-27deKOqxn_UKryrfjACPOheTX2DzpDEUIg2U" alt="Kopi Susu Abidzar" class="w-11 h-11 rounded object-cover bg-beige shrink-0">
+                    <span data-design-text-token="title-md" class="row-name font-body text-title-md text-cokelat-gelap">Kopi Susu Abidzar</span>
+                  </div>
+                </td>
+                <td class="py-3.5 px-gutter-md">
+                  <span data-design-text-token="body-md" class="row-cat font-body text-body-md text-light-on-surface-variant">Minuman Kopi</span>
+                </td>
+                <td class="py-3.5 px-gutter-md">
+                  <span data-design-text-token="mono-md" class="row-price font-mono text-mono-md tabular-nums text-cokelat-gelap">Rp 28.000</span>
+                </td>
+                <td class="py-3.5 px-gutter-lg text-right">
+                  <div class="inline-flex items-center gap-gutter-xs">
+                    <button type="button" class="edit-row p-2 rounded text-light-on-surface-variant hover:text-light-primary hover:bg-cream transition-colors" aria-label="Edit Kopi Susu Abidzar">
+                      <i data-lucide="pencil" class="w-4 h-4" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="delete-row p-2 rounded text-light-on-surface-variant hover:text-light-error hover:bg-light-error-container/40 transition-colors" aria-label="Hapus Kopi Susu Abidzar">
+                      <i data-lucide="trash-2" class="w-4 h-4" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr class="menu-row">
+                <td class="py-3.5 px-gutter-lg">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrALD5JR-NrTsJLuEUUBwC16yOdj0Ve2oMgOspgXJyj28Cy93fJH2A-YwCd7QnxNFIt_CzLfE11eQJbSFWKxcjODu5E0nObVQHrq-iCUbwI5FxSLpBVfSvJq1YFfUqYmA6kAY02WWf5NyVJUCsMd0vyQjxWUsSrL4lAb_7eEvcCRaZPKOGF6PnO3LP7yrqZBnutIeoOV_0FhgveBB8ECA_EbSkfg_AzsDDT2sTr0NbNIGUUiED2BnQ" alt="V60 Arabika Gayo" class="w-11 h-11 rounded object-cover bg-beige shrink-0">
+                    <span data-design-text-token="title-md" class="row-name font-body text-title-md text-cokelat-gelap">V60 Arabika Gayo</span>
+                  </div>
+                </td>
+                <td class="py-3.5 px-gutter-md">
+                  <span data-design-text-token="body-md" class="row-cat font-body text-body-md text-light-on-surface-variant">Minuman Kopi</span>
+                </td>
+                <td class="py-3.5 px-gutter-md">
+                  <span data-design-text-token="mono-md" class="row-price font-mono text-mono-md tabular-nums text-cokelat-gelap">Rp 32.000</span>
+                </td>
+                <td class="py-3.5 px-gutter-lg text-right">
+                  <div class="inline-flex items-center gap-gutter-xs">
+                    <button type="button" class="edit-row p-2 rounded text-light-on-surface-variant hover:text-light-primary hover:bg-cream transition-colors" aria-label="Edit V60 Arabika Gayo">
+                      <i data-lucide="pencil" class="w-4 h-4" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="delete-row p-2 rounded text-light-on-surface-variant hover:text-light-error hover:bg-light-error-container/40 transition-colors" aria-label="Hapus V60 Arabika Gayo">
+                      <i data-lucide="trash-2" class="w-4 h-4" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr class="menu-row">
+                <td class="py-3.5 px-gutter-lg">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBc53ZQoR-sUMrKlpfVBFY-4zNAohpbNxdwFBmqnZ_RxVA1EFjeQpLbfOfhzQtueqZTLHZXB4Tr44PcwcAmIQCphGUf2NTR4Xmr-30txZPpnuC6kzv0QEdNP13HsIN38wX3N22LnGgfhzs0Pyne9uLYhEEB8IrnwVmY-wlp7tM2S23nFwUNKOPN8MI3-k0j3RB4j6h5P1mBS7YkagaEkeb90bbnOx9-Vwm3i8zt41tlCm63YVgPmfbTgtk" alt="Matcha Crème Latte" class="w-11 h-11 rounded object-cover bg-beige shrink-0">
+                    <span data-design-text-token="title-md" class="row-name font-body text-title-md text-cokelat-gelap">Matcha Crème Latte</span>
+                  </div>
+                </td>
+                <td class="py-3.5 px-gutter-md">
+                  <span data-design-text-token="body-md" class="row-cat font-body text-body-md text-light-on-surface-variant">Minuman Non-Kopi</span>
+                </td>
+                <td class="py-3.5 px-gutter-md">
+                  <span data-design-text-token="mono-md" class="row-price font-mono text-mono-md tabular-nums text-cokelat-gelap">Rp 34.000</span>
+                </td>
+                <td class="py-3.5 px-gutter-lg text-right">
+                  <div class="inline-flex items-center gap-gutter-xs">
+                    <button type="button" class="edit-row p-2 rounded text-light-on-surface-variant hover:text-light-primary hover:bg-cream transition-colors" aria-label="Edit Matcha Crème Latte">
+                      <i data-lucide="pencil" class="w-4 h-4" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="delete-row p-2 rounded text-light-on-surface-variant hover:text-light-error hover:bg-light-error-container/40 transition-colors" aria-label="Hapus Matcha Crème Latte">
+                      <i data-lucide="trash-2" class="w-4 h-4" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr class="menu-row">
+                <td class="py-3.5 px-gutter-lg">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAp9MFgUaNIKvpLtOMaJZ_kzU8TM6X5uydzKgkByytuXKtagsZ6HN_c_wL1LFY8DWaEDHNfJIv7GQePA5Dvabkxkun2pSnXiePNdxf28ldAn4CtcOYtEO8u1i5tq09kXcmLJOMOlOfGud5aR5-wY0KVYPKXACqu5yVe0agg-B_lDPNofSpqAe2LdkrVpxgjTSSKRMIvvPWQ545_7oT330k4A93qOifoH98a-9OGR-JeghKr2yzDmkqDv4Utzh-A" alt="Butter Croissant" class="w-11 h-11 rounded object-cover bg-beige shrink-0">
+                    <span data-design-text-token="title-md" class="row-name font-body text-title-md text-cokelat-gelap">Butter Croissant</span>
+                  </div>
+                </td>
+                <td class="py-3.5 px-gutter-md">
+                  <span data-design-text-token="body-md" class="row-cat font-body text-body-md text-light-on-surface-variant">Makanan &amp; Camilan</span>
+                </td>
+                <td class="py-3.5 px-gutter-md">
+                  <span data-design-text-token="mono-md" class="row-price font-mono text-mono-md tabular-nums text-cokelat-gelap">Rp 25.000</span>
+                </td>
+                <td class="py-3.5 px-gutter-lg text-right">
+                  <div class="inline-flex items-center gap-gutter-xs">
+                    <button type="button" class="edit-row p-2 rounded text-light-on-surface-variant hover:text-light-primary hover:bg-cream transition-colors" aria-label="Edit Butter Croissant">
+                      <i data-lucide="pencil" class="w-4 h-4" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="delete-row p-2 rounded text-light-on-surface-variant hover:text-light-error hover:bg-light-error-container/40 transition-colors" aria-label="Hapus Butter Croissant">
+                      <i data-lucide="trash-2" class="w-4 h-4" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Panel 2: Kelola Kategori -->
+      <section id="panel-kategori" hidden class="bg-putih rounded-xl p-gutter-xl border border-light-outline-variant/40 shadow-sm flex flex-col gap-gutter-lg">
+        <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-cokelat-gelap">Kategori Menu</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+          <div class="rounded-lg bg-cream/60 p-gutter-lg border border-light-outline-variant/40 flex items-center justify-between">
+            <span data-design-text-token="title-md" class="font-body text-title-md text-cokelat-gelap">Minuman Kopi</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-primary">3 menu</span>
+          </div>
+          <div class="rounded-lg bg-cream/60 p-gutter-lg border border-light-outline-variant/40 flex items-center justify-between">
+            <span data-design-text-token="title-md" class="font-body text-title-md text-cokelat-gelap">Minuman Non-Kopi</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-primary">3 menu</span>
+          </div>
+          <div class="rounded-lg bg-cream/60 p-gutter-lg border border-light-outline-variant/40 flex items-center justify-between">
+            <span data-design-text-token="title-md" class="font-body text-title-md text-cokelat-gelap">Makanan &amp; Camilan</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-primary">2 menu</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel 3: Data Pesanan -->
+      <section id="panel-pesanan" hidden class="bg-putih rounded-xl border border-light-outline-variant/40 shadow-sm overflow-hidden flex flex-col">
+        <div class="p-gutter-lg border-b border-light-outline-variant/40 flex items-center justify-between">
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-cokelat-gelap">Data Pesanan Masuk</h2>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Pesanan WhatsApp terbaru</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-cream/60 border-b border-light-outline-variant/40">
+                <th data-design-text-token="label-sm" class="py-3 px-gutter-lg font-body text-label-sm uppercase tracking-wider text-light-on-surface-variant">Pelanggan</th>
+                <th data-design-text-token="label-sm" class="py-3 px-gutter-md font-body text-label-sm uppercase tracking-wider text-light-on-surface-variant">Pesanan</th>
+                <th data-design-text-token="label-sm" class="py-3 px-gutter-md font-body text-label-sm uppercase tracking-wider text-light-on-surface-variant">Metode</th>
+                <th data-design-text-token="label-sm" class="py-3 px-gutter-lg font-body text-label-sm uppercase tracking-wider text-light-on-surface-variant text-right">Total</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant/30">
+              <tr>
+                <td class="py-3.5 px-gutter-lg">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-cokelat-gelap">Nadia Pratama</span>
+                </td>
+                <td class="py-3.5 px-gutter-md">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">2x Kopi Susu Abidzar, 1x Butter Croissant</span>
+                </td>
+                <td class="py-3.5 px-gutter-md">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ambil di Tempat</span>
+                </td>
+                <td class="py-3.5 px-gutter-lg text-right">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-cokelat-gelap">Rp 81.000</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-gutter-lg">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-cokelat-gelap">Rizky Fauzan</span>
+                </td>
+                <td class="py-3.5 px-gutter-md">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">1x V60 Arabika Gayo, 1x Matcha Crème Latte</span>
+                </td>
+                <td class="py-3.5 px-gutter-md">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Makan di Tempat</span>
+                </td>
+                <td class="py-3.5 px-gutter-lg text-right">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-cokelat-gelap">Rp 66.000</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Modal Tambah / Edit Produk -->
+    <div id="product-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 bg-cokelat-gelap/50 flex items-center justify-center p-gutter-md">
+      <div class="bg-putih rounded-xl p-gutter-xl w-full max-w-md border border-light-outline-variant/40 shadow-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <h2 id="modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-cokelat-gelap">Tambah Produk Baru</h2>
+          <button type="button" id="close-modal" aria-label="Tutup modal" class="p-2 rounded-full text-light-on-surface-variant hover:bg-cream">
+            <i data-lucide="x" class="w-4 h-4" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <form id="product-form" class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-cokelat-gelap">Nama Produk</span>
+            <input id="prod-name" type="text" required placeholder="Contoh: Caramel Macchiato" class="w-full rounded px-gutter-md py-2.5 bg-putih border border-light-outline-variant text-cokelat-gelap font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-cokelat-gelap">Kategori</span>
+            <select id="prod-cat" class="w-full rounded px-gutter-md py-2.5 bg-putih border border-light-outline-variant text-cokelat-gelap font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="Minuman Kopi">Minuman Kopi</option>
+              <option value="Minuman Non-Kopi">Minuman Non-Kopi</option>
+              <option value="Makanan &amp; Camilan">Makanan &amp; Camilan</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-cokelat-gelap">Harga (Rp)</span>
+            <input id="prod-price" type="number" inputmode="numeric" required placeholder="30000" class="w-full rounded px-gutter-md py-2.5 bg-putih border border-light-outline-variant text-cokelat-gelap font-mono text-mono-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+            <button type="button" id="cancel-modal" class="px-gutter-lg py-2.5 rounded bg-beige text-cokelat-gelap font-body text-label-lg hover:bg-light-surface-container-high transition-colors">
+              <span data-design-text-token="label-lg">Batal</span>
+            </button>
+            <button type="submit" class="px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-cokelat-kopi transition-colors">
+              <span data-design-text-token="label-lg">Simpan Produk</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="ff17dd347e5f40f9===../../images/menu_kopi_susu_abidzar.jpg">
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+
+      const navToggle = document.getElementById('admin-nav-toggle');
+      const nav = document.getElementById('admin-nav');
+      if (navToggle && nav) {
+        navToggle.addEventListener('click', () => {
+          nav.classList.toggle('hidden');
+        });
+      }
+
+      const tabs = Array.from(document.querySelectorAll('.admin-tab'));
+      const panels = {
+        menu: document.getElementById('panel-menu'),
+        kategori: document.getElementById('panel-kategori'),
+        pesanan: document.getElementById('panel-pesanan')
+      };
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const target = tab.getAttribute('data-panel-tab');
+          tabs.forEach((t) => {
+            const active = t === tab;
+            t.classList.toggle('bg-cokelat-kopi', active);
+            t.classList.toggle('text-putih', active);
+            t.classList.toggle('text-beige', !active);
+          });
+          Object.keys(panels).forEach((key) => {
+            if (panels[key]) {
+              if (key === target) panels[key].removeAttribute('hidden');
+              else panels[key].setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      const modal = document.getElementById('product-modal');
+      const openBtn = document.getElementById('open-add-modal');
+      const closeBtn = document.getElementById('close-modal');
+      const cancelBtn = document.getElementById('cancel-modal');
+      const form = document.getElementById('product-form');
+      const tbody = document.getElementById('admin-menu-body');
+      const statProducts = document.getElementById('stat-products');
+
+      function openModal() { if (modal) modal.removeAttribute('hidden'); }
+      function closeModal() { if (modal) modal.setAttribute('hidden', ''); }
+
+      if (openBtn) openBtn.addEventListener('click', openModal);
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+      if (cancelBtn) cancelBtn.addEventListener('click', closeModal);
+
+      if (tbody) {
+        tbody.addEventListener('click', (e) => {
+          const delBtn = e.target.closest('.delete-row');
+          if (delBtn) {
+            const row = delBtn.closest('.menu-row');
+            if (row) row.remove();
+            if (statProducts) {
+              statProducts.textContent = String(document.querySelectorAll('.menu-row').length);
+            }
+          }
+        });
+      }
+
+      if (form && tbody) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = (document.getElementById('prod-name').value || '').trim();
+          const cat = document.getElementById('prod-cat').value;
+          const priceVal = parseInt(document.getElementById('prod-price').value || '0', 10);
+          const priceStr = 'Rp ' + priceVal.toLocaleString('id-ID');
+
+          const tr = document.createElement('tr');
+          tr.className = 'menu-row';
+          tr.innerHTML =
+            '<td class="py-3.5 px-gutter-lg"><div class="flex items-center gap-gutter-md">' +
+            '<img src="https://lh3.googleusercontent.com/aida/ALJJyrDRiGDDK1K-F37velFnkBc3T17lbnHvTUuKWHHGiGllOdHKl-EKZHwvYEiWQhN-SEgRDnxZxHJCHddKWJTRR1bLe7iQKa_-eKrcdoaiaZ2e2GSoIohDUfaFiaiaFh5lVLsG97mWXJASKTjeASRpq9LZtpMfA_Q7vRlW7V-gGH-sJSFpRQvbgvLWY7UuBuHX2CfK2bwnJuQREyF620yGl0vmkl54rY-27deKOqxn_UKryrfjACPOheTX2DzpDEUIg2U" alt="' + name + '" class="w-11 h-11 rounded object-cover bg-beige shrink-0">' +
+            '<span data-design-text-token="title-md" class="row-name font-body text-title-md text-cokelat-gelap">' + name + '</span></div></td>' +
+            '<td class="py-3.5 px-gutter-md"><span data-design-text-token="body-md" class="row-cat font-body text-body-md text-light-on-surface-variant">' + cat + '</span></td>' +
+            '<td class="py-3.5 px-gutter-md"><span data-design-text-token="mono-md" class="row-price font-mono text-mono-md tabular-nums text-cokelat-gelap">' + priceStr + '</span></td>' +
+            '<td class="py-3.5 px-gutter-lg text-right"><div class="inline-flex items-center gap-gutter-xs">' +
+            '<button type="button" class="delete-row p-2 rounded text-light-on-surface-variant hover:text-light-error hover:bg-light-error-container/40 transition-colors" aria-label="Hapus ' + name + '"><i data-lucide="trash-2" class="w-4 h-4" aria-hidden="true"></i></button></div></td>';
+
+          tbody.appendChild(tr);
+          if (window.lucide) lucide.createIcons();
+          if (statProducts) statProducts.textContent = String(document.querySelectorAll('.menu-row').length);
+          form.reset();
+          closeModal();
+        });
+      }
+    });
+  </script>
+
+
+</body></html>
